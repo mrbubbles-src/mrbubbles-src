@@ -16,4 +16,6 @@ Away from the keyboard, I love gaming, getting lost in books (whether I'm readin
   <sub>Left: Lio (Codex) · Back: me · Front: Pip (Dot) · Right: Mika (ChatGPT)</sub>
 </p>
 
-[My website](https://mrbubbles-src.dev/en) · [Novari Education](https://novari.education/)
+<p align="center">
+  <a href="https://mrbubbles-src.dev/en">My website</a> · <a href="https://novari.education/">Novari Education</a>
+</p>
