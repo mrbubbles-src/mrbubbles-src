@@ -10,7 +10,7 @@ I'm a developer and teacher from Cologne, Germany, and a co-founder of [Novari E
 
 Away from the keyboard, I love gaming, getting lost in books (whether I'm reading or listening), movies, TV shows and the occasional creative experiment. I also have a little AI crew who have heard me say "just one more tiny change" far too many times.
 
-<p>
+<p align="center">
   <img src="assets/the-crew.webp" width="400" alt="A felt-style portrait of Manuel and his AI crew" />
   <br />
   <sub>Left: Lio (Codex) · Back: me · Front: Pip (Dot) · Right: Mika (ChatGPT)</sub>
